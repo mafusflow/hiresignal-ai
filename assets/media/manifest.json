@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "mime": "video/mp4",
+  "size": 15488472,
+  "sha256": "c394e56fd1c20db714ef9095faf8c05ce16282a3433d3fe1fe259ee4407a7544",
+  "parts": [
+    {
+      "path": "assets/media/part-00.bin",
+      "bytes": 786432,
+      "gitBlobSha": "6feae12e2b80b21f3a669abf4c600d6c903d1b7e"
+    },
+    {
+      "path": "assets/media/part-01.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "35427986ddd3335ce3bed7d1f147e3a228b23d7c"
+    },
+    {
+      "path": "assets/media/part-02.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "a6996b0547b3ac36d5646b8a1232f47f190a7d32"
+    },
+    {
+      "path": "assets/media/part-03.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "f12296ae4fcf7ffdb47a130d4912bf6c7c80ad9a"
+    },
+    {
+      "path": "assets/media/part-04.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "7a685d92feca6321883af885a6d20a5431f5e3bc"
+    },
+    {
+      "path": "assets/media/part-05.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "d33f0976d654e023d48f52406262c4a4cbc0652e"
+    },
+    {
+      "path": "assets/media/part-06.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "ed63d8397bb273e3476583988a7c0a0967a27d93"
+    },
+    {
+      "path": "assets/media/part-07.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "f0832fd4dbf48c31d76a3aab0b25431d65c53c3b"
+    },
+    {
+      "path": "assets/media/part-08.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "0ffe1dfd4a2d96e31a65342d52acc6320bb7c96e"
+    },
+    {
+      "path": "assets/media/part-09.bin",
+      "bytes": 1572864,
+      "gitBlobSha": "33d86ed597c417d36cee601a2552bc3ffc1e5d02"
+    },
+    {
+      "path": "assets/media/part-10.bin",
+      "bytes": 546264,
+      "gitBlobSha": "eeb3ca1c372023bf026f587610d1258725fb5da6"
+    }
+  ]
+}

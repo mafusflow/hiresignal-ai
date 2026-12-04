@@ -14,6 +14,8 @@ Visit the [client-facing portfolio](https://mafusflow.github.io/hiresignal-ai/) 
 
 ![Development workspace inventory](assets/gallery/inventory.webp)
 
+The [narrated video showcase](https://mafusflow.github.io/hiresignal-ai/#video) provides a web-optimized 720p edition. Eleven binary parts are reassembled and checked against the full MP4 SHA-256 before playback. Audio is copied without re-encoding.
+
 ## Architecture
 
 ```mermaid
