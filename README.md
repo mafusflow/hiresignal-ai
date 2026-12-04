@@ -8,6 +8,12 @@ An independent portfolio engineering project by **MafusFlow**. HireSignal AI add
 
 Visit the [client-facing portfolio](https://mafusflow.github.io/hiresignal-ai/) or open the [interactive demonstration](https://mafusflow.github.io/hiresignal-ai/demo.html) directly. For offline use, download and open [demo.html](demo.html). The walkthrough uses synthetic QA data and makes no external API calls. Read the [case study](docs/case-study.md) for the project overview.
 
+## Visual showcase
+
+[Browse the nine-image project gallery](https://mafusflow.github.io/hiresignal-ai/#gallery). Presentation-styled visuals are based on development screenshots and are not raw audit evidence; sensitive account details are concealed. The Clay starter table illustrates enrichment, not live HireSignal AI lead results.
+
+![Development workspace inventory](assets/gallery/inventory.webp)
+
 ## Architecture
 
 ```mermaid
